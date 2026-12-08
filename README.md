@@ -10,7 +10,7 @@
 이상현상을 조사하는 수상한 회사의 분석관이 되어,<br>
 현장에서 올라온 기록 속 진실을 맞춰 가는 조사 게임.
 
-<sub>Unity · PC (Steam)</sub>
+<sub>Unity · C# · PC (Steam)</sub>
 
 ## 🛠 Web Apps
 
@@ -18,15 +18,20 @@
 
 여러 오픈마켓의 상품·주문·재고·정산을 한 곳에서 관리하는 셀러용 통합 관리 앱.
 
-<sub>Flutter · Node.js · PostgreSQL · Windows / macOS / Android / iOS</sub>
+<sub>Flutter · Node.js · TypeScript · PostgreSQL · Docker · Windows / macOS / Android / iOS</sub>
 
 ### PrivateTrip — 여행서랍
 
 여행 일정과 기록을 한 서랍에 담는 개인 여행 웹앱 (PWA).
 
+<sub>JavaScript · Node.js · PWA · Leaflet · MapLibre GL</sub>
+
 ## 🧰 Stack
 
-Unity · C# · Flutter · Dart · Node.js · TypeScript · PostgreSQL · Docker
+**Game** — Unreal Engine · C++ · Unity · C#<br>
+**App & Web** — Flutter · Dart · Node.js · TypeScript · JavaScript<br>
+**Database** — PostgreSQL · Microsoft SQL Server<br>
+**Infra** — Docker · Cloudflare
 
 ## 📫 Contact
 
