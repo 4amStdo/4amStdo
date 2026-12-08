@@ -1,16 +1,33 @@
-## Hi there 👋
+# 4amStdo 🌙
 
-<!--
-**4amStdo/4amStdo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+새벽 4시, 가장 조용한 시간에 만드는 게임과 생산성 웹앱.<br>
+기획부터 개발, 운영까지 혼자 하는 1인 스튜디오입니다.
 
-Here are some ideas to get you started:
+## 🎮 Game
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Redemption Corp. — *In Development*
+
+이상현상을 조사하는 수상한 회사의 분석관이 되어,<br>
+현장에서 올라온 기록 속 진실을 맞춰 가는 조사 게임.
+
+<sub>Unity · PC (Steam)</sub>
+
+## 🛠 Web Apps
+
+### WIMM — What's In My Mall?
+
+여러 오픈마켓의 상품·주문·재고·정산을 한 곳에서 관리하는 셀러용 통합 관리 앱.
+
+<sub>Flutter · Node.js · PostgreSQL · Windows / macOS / Android / iOS</sub>
+
+### PrivateTrip — 여행서랍
+
+여행 일정과 기록을 한 서랍에 담는 개인 여행 웹앱 (PWA).
+
+## 🧰 Stack
+
+Unity · C# · Flutter · Dart · Node.js · TypeScript · PostgreSQL · Docker
+
+## 📫 Contact
+
+4amstdo.official@gmail.com
